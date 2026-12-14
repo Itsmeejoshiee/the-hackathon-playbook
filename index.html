@@ -57,6 +57,7 @@ nav button:focus-visible{outline:2px solid var(--r);outline-offset:2px}
 nav{left:16px;right:16px;bottom:16px;justify-content:space-between;mix-blend-mode:normal;background:rgba(0,0,0,.85);padding:8px;border-radius:999px}nav button{width:52px;height:52px}.bot{display:none}}
 .qrs{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch;max-width:900px}.qr{display:grid;gap:6px;width:clamp(200px,20vw,300px);max-width:100%;padding:18px;border-radius:24px;background:var(--k);color:var(--w);text-decoration:none}.qr:hover{outline:2px solid var(--r)}.qr:focus-visible{outline:2px solid var(--r);outline-offset:3px}.qrimg{background:#fff;border-radius:14px;padding:6px;margin-bottom:8px}.qr b{font:700 clamp(18px,1.6vw,22px) 'Space Mono',monospace}.qr span:last-child{color:#aaa;font-size:clamp(14px,1.2vw,17px);overflow-wrap:anywhere}
 .nth{position:relative;margin:0;width:clamp(220px,30vw,440px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--k);justify-self:center}.cx{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,96px);align-items:center}@media(max-width:760px){.cx{grid-template-columns:minmax(0,1fr)}}.nth img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:grayscale(1) contrast(1.15) brightness(.95);display:block}.nth::after{content:'';position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.35) 1.2px,transparent 1.8px) 0 0/6px 6px;pointer-events:none}.nd{position:absolute;top:18px;right:18px;width:16px;height:16px;border-radius:50%;background:var(--r);z-index:1}
+.tree{margin:0;background:var(--k);color:var(--w);border-radius:24px;padding:clamp(20px,2.4vw,36px);font:clamp(14px,1.6vw,24px)/1.5 'Space Mono',monospace;overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -148,6 +149,28 @@ nav{left:16px;right:16px;bottom:16px;justify-content:space-between;mix-blend-mod
   <div class="in"><div class="big" aria-hidden="true">08</div>
     <h2>Documentation is underrated</h2>
     <ul><li>README: what it is, how to run it, stack, team</li><li>Write down decisions as you go</li><li>Keep one shared doc your whole team can check</li><li>Future employers read your repo</li></ul>
+  </div>
+  <div class="bot"></div>
+</section>
+
+<section aria-roledescription="slide" tabindex="-1" class="s l">
+  <div class="top"></div>
+  <div class="in">
+    <h2>Organize by feature</h2>
+    <div class="two" style="align-items:center">
+      <pre class="tree" aria-label="Example feature-based folder structure">src/
+├─ features/
+│  ├─ auth/
+│  │  ├─ components/
+│  │  ├─ hooks/
+│  │  └─ api.ts
+│  ├─ events/
+│  └─ profile/
+└─ shared/
+   ├─ ui/
+   └─ utils/</pre>
+      <ul><li>Group files by feature, not by file type</li><li>Clear names over clever code</li><li>Small functions that do one thing</li><li>Delete dead code</li></ul>
+    </div>
   </div>
   <div class="bot"></div>
 </section>
